@@ -21,6 +21,7 @@ Agents: read this index, then open only the files relevant to your task.
 | [D-015](D-015-git-with-git-lfs-for-source-control.md) | Technical | Use Git with Git LFS for source control | Accepted |
 | [D-016](D-016-host-repo-on-github.md) | Technical | Host the repo on GitHub | Accepted |
 | [D-017](D-017-reuse-existing-gitignore-and-gitattributes.md) | Technical | Reuse Sean's existing .gitignore and .gitattributes | Accepted |
+| [D-018](D-018-project-name-and-layout.md) | Technical | Project is named AigenticARPG and lives in the repo root | Accepted |
 
 ## Ideas (not yet decided)
 
