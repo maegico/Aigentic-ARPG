@@ -8,6 +8,7 @@ Run from the repo root in PowerShell. Close the Unreal Editor first: it locks th
 
 - Build: `.\Scripts\Build.ps1` (editor target, Win64 Development)
 - Test: `.\Scripts\Test.ps1` (all `AigenticARPG.*` tests, headless), or `.\Scripts\Test.ps1 -Filter AigenticARPG.<Area> -Build`
+- History: `.\Scripts\Show-History.ps1` opens a page of past build/test runs (D-020)
 
 Both exit non-zero on failure and print the log path. The engine root comes from `UE_ROOT` (default `E:\Epic Games\UE_5.8`).
 A change is done only when the build succeeds and the tests pass.

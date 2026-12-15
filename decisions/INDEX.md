@@ -23,6 +23,7 @@ Agents: read this index, then open only the files relevant to your task.
 | [D-017](D-017-reuse-existing-gitignore-and-gitattributes.md) | Technical | Reuse Sean's existing .gitignore and .gitattributes | Accepted |
 | [D-018](D-018-project-name-and-layout.md) | Technical | Project is named AigenticARPG and lives in the repo root | Accepted |
 | [D-019](D-019-command-line-build-and-test-scripts.md) | Workflow | Build and test with Scripts/Build.ps1 and Scripts/Test.ps1; tests named `AigenticARPG.<Area>.<Name>` | Accepted |
+| [D-020](D-020-local-build-and-test-run-history.md) | Workflow | Record build/test runs locally and show them with Scripts/Show-History.ps1 | Accepted |
 
 ## Ideas (not yet decided)
 
